@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-c943daa1195b4d358f91aaa0fb51c946-deployment-38f65e99-9ee3-401e-9ad9-8dd759b1ac8e
+  namespace: apps-dev
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "mayson_platform_auth"
+    AUTH_P_TABLE_OPTION: "email"
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "macnorsnclkamocpmepinrpvina;kemcpcnerpibpancpnapeoncpin"
+    AUTH_P_TOKEN_EXPIRY: "0"
+    AUTH_P_ENABLED_METHODS: "PASS,PASS_2FA_EMAIL"
+    CFG_EMAIL_OPTION: "custom"
+    CFG_EMAIL_PROVIDER: "smtp"
+    CFG_EMAIL_SMTP_SERVER: "key_002d4c09754f46acb87ab6204692c335"
+    CFG_EMAIL_SMTP_PORT: "key_ce77f7597d1c48408faeade09c490f19"
+    CFG_EMAIL_SMTP_EMAIL: "key_82e9a85f825d401abbd8ca5e954cd043"
+    CFG_EMAIL_SMTP_PASS: "key_f71b7ce8e81a40e9b399771946a6013c"
+    CFG_EMAIL_SMTP_FROM: "abhigyan.pal@backstract.io"
